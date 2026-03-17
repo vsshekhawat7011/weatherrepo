@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: #000; */
+}
+
+/* Main App */
+.weather-app {
+  width: 360px;
+  padding: 25px;
+  border-radius: 25px;
+  text-align: center;
+  color: #fff;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.3);
+  transition: background 0.5s ease;
+}
+
+/* 🌞 HOT */
+.weather-app.hot {
+  background: linear-gradient(135deg, #ff512f, #f09819);
+}
+
+/* 🌤 NORMAL */
+.weather-app.normal {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* ❄️ COLD */
+.weather-app.cold {
+  background: linear-gradient(135deg, #83a4d4, #b6fbff);
+  color: #002;
+}
+
+/* Title */
+.title {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  font-weight: 600;
+}
+
+/* Card */
+.weather-card {
+  background: rgba(255,255,255,0.25);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+/* Image */
+.weather-img {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+/* Temp */
+.temp {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+/* City */
+.city {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Details */
+.details {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  flex: 1;
+  background: rgba(0,0,0,0.25);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.box p {
+  font-size: 13px;
+}
+
+.box span {
+  font-size: 16px;
+  font-weight: 500;
+}
+body.hot {
+  background: linear-gradient(135deg, #ff512f, #f09819);
+}
+
+body.normal {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+body.cold {
+  background: linear-gradient(135deg, #83a4d4, #b6fbff);
+}
